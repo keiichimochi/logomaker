@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Aile ロゴメーカー</title>
+    <meta
+      name="description"
+      content="Keyword-driven logo sampler that previews macOS system fonts and curated web fonts."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;600&family=Lobster&family=Merriweather:wght@400;700&family=Montserrat:wght@500;700&family=Oswald:wght@400;500&family=Pacifico&family=Poppins:wght@400;600&family=Raleway:wght@400;600&family=Roboto+Mono:wght@400;600&display=swap"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="page">
+      <header class="page__hero">
+        <div>
+          <p class="page__tag">Static ロゴサンプラー</p>
+          <h1>Aile ロゴメーカー</h1>
+          <p class="page__lede">
+            入力したキーワードを 20 種類のフォント（macOS 標準 10 / Web 10）で即座にプレビューします。
+          </p>
+        </div>
+        <label class="keyword-input">
+          <span>キーワード</span>
+          <input id="keyword" type="text" placeholder="Aile" value="Aile" />
+          <small>未入力の場合は既定の “Aile” が表示されます。</small>
+        </label>
+      </header>
+
+      <section class="grid" id="font-grid"></section>
+    </main>
+
+    <script src="app.js" type="module"></script>
+  </body>
+</html>

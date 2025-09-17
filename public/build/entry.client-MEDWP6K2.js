@@ -1,0 +1,1 @@
+import{a as _,g as e}from"/build/_shared/chunk-CL7ZY5MS.js";import{b as y,c as t,d as E,e as i}from"/build/_shared/chunk-MFPRU5OA.js";var c=y(o=>{"use strict";var n=_();o.createRoot=n.createRoot,o.hydrateRoot=n.hydrateRoot;var m});var a=t(E(),1),R=t(c(),1);var r=t(i(),1);(0,R.hydrateRoot)(document,(0,r.jsx)(a.StrictMode,{children:(0,r.jsx)(e,{})}));
